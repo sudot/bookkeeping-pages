@@ -1,0 +1,1 @@
+import{Q as a,a as r}from"./QLayout-rZtUprk2.js";import{_ as n,ag as s,f as c,j as _,k as e,m as t}from"./index-CZ3cME1A.js";import"./QResizeObserver-BaZhk9m9.js";const m={};function f(i,p){const o=s("router-view");return _(),c(r,{view:"lHh Lpr lFf"},{default:e(()=>[t(a,null,{default:e(()=>[t(o,{name:"emptyView"})]),_:1})]),_:1})}const w=n(m,[["render",f]]);export{w as default};
